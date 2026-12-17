@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Cơ Ngơi Giải Trí - Quản Lý Công Ty</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FFFDF9; --ink:#5C4B51; --peach:#FFE3D8; --mint:#DCF2E6; --butter:#FFF3C4;
+  --pink:#FFD6E0; --blue:#D9EEFF;
+}
+*{font-family:'Quicksand',sans-serif;}
+body{background:var(--cream); color:var(--ink);}
+.stage{max-width:450px; margin:0 auto; min-height:100vh; background:var(--cream); position:relative; border-left:1px solid #eee; border-right:1px solid #eee;}
+.card-soft{border:1.5px solid var(--ink); border-radius:1.5rem;}
+.btn{border:1.5px solid var(--ink); border-radius:1rem; padding:.5rem 1rem; font-weight:600; transition:.15s; background:#fff;}
+.btn:active{transform:scale(.96);}
+.btn-primary{background:var(--peach);}
+.btn-mint{background:var(--mint);}
+.btn-butter{background:var(--butter);}
+.btn-pink{background:var(--pink);}
+.btn-blue{background:var(--blue);}
+.btn:disabled{opacity:.4; pointer-events:none;}
+.modal-bg{background:rgba(92,75,81,.45); backdrop-filter:blur(2px);}
+.scrollbar-thin::-webkit-scrollbar{width:5px;}
+.scrollbar-thin::-webkit-scrollbar-thumb{background:#d8cfc9; border-radius:4px;}
+.breathe{animation:breathe 3.2s ease-in-out infinite;}
+@keyframes breathe{0%,100%{transform:translateY(0);}50%{transform:translateY(-3px);}}
+.bar-track{background:#f1e9e2; border-radius:999px; height:.6rem; overflow:hidden; border:1px solid #e3d8d0;}
+.bar-fill{height:100%; border-radius:999px; transition:width .4s;}
+.tab-btn.active{background:var(--peach); font-weight:700;}
+.heart{color:#e8607a;}
+.speech-bubble{position:relative; background:#fff; border:1.5px solid var(--ink); border-radius:1.2rem; padding:.6rem .9rem;}
+.speech-bubble:after{content:"";position:absolute; left:28px; bottom:-9px; border-width:9px 7px 0 7px; border-style:solid; border-color:var(--ink) transparent transparent transparent;}
+.speech-bubble:before{content:"";position:absolute; left:29.5px; bottom:-6.5px; border-width:7px 6px 0 6px; border-style:solid; border-color:#fff transparent transparent transparent; z-index:1;}
+.badge{font-size:.65rem; padding:.1rem .5rem; border-radius:999px; border:1px solid var(--ink); font-weight:700;}
+.fade-in{animation:fadein .25s ease;}
+@keyframes fadein{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);}}
+input,select,textarea{font-family:'Quicksand',sans-serif;}
+.sig-canvas{touch-action:none; cursor:crosshair;}
+</style>
+</head>
+<body>
+<div id="app" class="stage"></div>
+<script src="game.js"></script>
+</body>
+</html>
